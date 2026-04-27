@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic&display=swap");
+
+:root {
+  --primary-color: #e4d9c9;
+  --secondary-color: #c7b08f;
+  --background-color: #212020;
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+  --white-color: #ffffff;
+  --text-color: #ffffff;
+  --error-color: #c94c4c;
+  --error-hover: #a83b3b;
+  --gray: #d0d0d0;
+  --gray-hover: #aaaaaa;
+  --font-family: "IBM Plex Sans Arabic", sans-serif;
+  --spacing-small: 8px;
+  --spacing-medium: 16px;
+  --spacing-large: 24px;
+  --border-radius: 12px;
+  --input-text: #fff;
+  --input-placeholder: #b3b3b3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+input::placeholder {
+  color: var(--input-placeholder);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #1a1a1a inset;
+  box-shadow: 0 0 0px 1000px #1a1a1a inset;
+  -webkit-text-fill-color: var(--text-primary);
+}
