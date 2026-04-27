@@ -1,16 +1,69 @@
-# React + Vite
+# Tethkar - Event Management Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application for event booking and management. Tethkar connects admins, event organizers, and users in a seamless event discovery and ticketing experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Admin
+- Manage event organizers
+- Add and manage cities and categories
+- Handle system-wide settings and notifications
 
-## React Compiler
+### Organizer
+- Create and manage events
+- Set ticket quantities and pricing
+- Assign events to categories and cities
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### User
+- Browse and discover events
+- Book tickets for events
+- Like and save favorite events
+- View ticket status (active/inactive based on event date)
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Frontend**
+- React
+- Vite
+- ESLint
+
+**Backend**
+- C# / ASP.NET
+- Entity Framework Core
+- SQL Server Express
+
+**Architecture**
+- Tethkar.DataLayer
+- Tethkar.APILayer
+- Tethkar.ServicesLayer
+
+## Getting Started
+
+### Prerequisites
+- Node.js
+- .NET SDK
+- SQL Server Express
+
+### Installation
+
+1. Clone the repository
+```bash
+   git clone https://github.com/pieninu/tethkar-events-management-platform.git
+```
+
+2. Install frontend dependencies
+```bash
+   cd Tethkar-platform
+   npm install
+```
+
+3. Run the frontend
+```bash
+   npm run dev
+```
+
+4. Set up your `.env` file with the required environment variables before running.
+
+## License
+
+This project is for educational purposes.
